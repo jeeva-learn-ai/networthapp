@@ -1,0 +1,41 @@
+.gradle
+/build/
+!gradle/wrapper/gradle-wrapper.jar
+*.db
+.DS_Store
+
+### STS ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+
+### IntelliJ IDEA ###
+.idea
+*.iws
+*.iml
+*.ipr
+
+### NetBeans ###
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+### Frontend (Node.js) ###
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+frontend/.git/
+sure-frontend/node_modules/
+sure-frontend/dist/
+
+### Build artifacts ###
+**/bin/
+**/build/
+!gradle/wrapper/
